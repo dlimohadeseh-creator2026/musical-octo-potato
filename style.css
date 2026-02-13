@@ -1,0 +1,58 @@
+body {
+  font-family: 'Tahoma', sans-serif;
+  background: linear-gradient(to bottom, #fceabb, #f8b500);
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  width: 90%;
+  max-width: 700px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+th {
+  background-color: #f8b500;
+  color: #fff;
+}
+
+.clickable {
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.clickable.empty:hover {
+  background-color: #ffe680;
+}
+
+.clickable.done {
+  color: green;
+  font-weight: bold;
+}
+
+.clickable.fail {
+  color: red;
+  font-weight: bold;
+}
